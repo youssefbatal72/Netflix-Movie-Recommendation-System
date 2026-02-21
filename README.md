@@ -1,5 +1,5 @@
 # Netflix Movie Recommendation System
-![1753644539114-netflix](https://github.com/user-attachments/assets/b636fd3d-c50b-470e-b988-c50ab1c8af7a)
+![1753644539114-netflix](https://github.com/user-attachments/assets/65154106-a8e7-4b9b-87be-fca5234577d3)
 
 
 Netflix is the world's largest online streaming service provider, with over 230 million subscribers as of 2023-Q1. It is crucial that they effectively cluster the shows that are hosted on their platform in order to enhance the user experience, thereby preventing subscriber churn.
